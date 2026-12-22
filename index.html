@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIME CAPSULE 2050</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h2>TIME CAPSULE <span>2050</span></h2>
+    <p>Your future is waiting.</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">✦ A MESSAGE THROUGH TIME ✦</p>
+      <h1>Dear Future Me,</h1>
+      <p>Write a letter today. Open it in the future.</p>
+    </section>
+
+    <section class="capsule-box">
+      <h2>Create Your Time Capsule</h2>
+
+      <form id="capsuleForm">
+
+        <label>Your Name</label>
+        <input type="text" id="userName"
+          placeholder="Enter your name" required>
+
+        <label>Your Future Letter</label>
+        <textarea id="letter"
+          placeholder="Write your dreams, goals and thoughts..."
+          required></textarea>
+
+        <label>Unlock Date</label>
+        <input type="date" id="unlockDate" required>
+
+        <button type="submit">🔒 Seal My Letter</button>
+
+      </form>
+
+      <p id="message"></p>
+    </section>
+
+    <section class="saved-section">
+      <h2>My Time Capsules</h2>
+      <div id="capsuleList"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made for tomorrow, remembered forever.</p>
+    <p>© 2050 TIME CAPSULE</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
