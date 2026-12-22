@@ -1,0 +1,153 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d1c;
+  color: #ffffff;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 20%, #17275b 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, #28154d 0%, transparent 40%);
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px;
+  border-bottom: 1px solid #26345c;
+}
+
+header h2 {
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+header span {
+  color: #48baff;
+}
+
+header p {
+  color: #9da9c9;
+  margin-top: 10px;
+}
+
+main {
+  width: 90%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 10px 35px;
+}
+
+.tag {
+  color: #55c5ff;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #ffffff, #65bfff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p:last-child {
+  color: #aab5d1;
+  line-height: 1.6;
+}
+
+.capsule-box {
+  background: rgba(25, 35, 67, 0.75);
+  border: 1px solid #354a83;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 35px rgba(48, 115, 255, 0.12);
+}
+
+.capsule-box h2,
+.saved-section h2 {
+  margin-bottom: 25px;
+  color: #8bcfff;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #dce8ff;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #405681;
+  background: #101a32;
+  color: white;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #42aaff;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #1678e9, #7749dc);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+#message {
+  margin-top: 15px;
+  color: #65d6ff;
+  text-align: center;
+}
+
+.saved-section {
+  padding: 40px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  color: #8290ad;
+  border-top: 1px solid #26345c;
+  line-height: 2;
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .capsule-box {
+    padding: 18px;
+  }
+}
